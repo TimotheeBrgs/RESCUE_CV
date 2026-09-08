@@ -86,7 +86,7 @@
             "ok_min_mean_abs": "",
             "ok_max_mean_abs": ""
         },
-        "fBECCSatm": {
+        "fBEatm": {
             "frequency": "yr", 
             "modeling_realm": "land", 
             "standard_name": "carbon_flux_from_bioenergy_crops_harvested_but_not_stored", 
@@ -96,7 +96,7 @@
             "long_name": "Carbon Flux from Bioenergy crops harvested but not stored (going back into the atmosphere) [kgC m-2 s-1]", 
             "comment": "", 
             "dimensions": "longitude latitude time", 
-            "out_name": "fBECCSatm", 
+            "out_name": "fBEatm", 
             "type": "real", 
             "positive": "up", 
             "valid_min": "", 
