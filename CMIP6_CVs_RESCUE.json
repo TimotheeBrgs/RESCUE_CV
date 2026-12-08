@@ -2836,6 +2836,81 @@
                     "none"
                 ]
             },
+	    "esm-1150-nocdr":{
+                "activity_id":[
+                    "RESCUE"
+                ],
+                "additional_allowed_model_components":[
+                    "AER",
+                    "CHEM",
+                    "BGC"
+                ],
+                "description":"Baseline of Pk 1150 GtCO2 with overshoot. No CDR interventions.",
+                "experiment":"No-CDR baseline for esm-1150-actall with disabled CDR",
+                "experiment_id":"esm-1150-nocdr",
+                "parent_activity_id":[
+                    "RESCUE"
+                ],
+                "parent_experiment_id":[
+                    "esm-hist"
+                ],
+                "required_model_components":[
+                    "AOGCM"
+                ],
+                "sub_experiment_id":[
+                    "none"
+                ]
+            },
+	    "esm-500os-nocdr":{
+                "activity_id":[
+                    "RESCUE"
+                ],
+                "additional_allowed_model_components":[
+                    "AER",
+                    "CHEM",
+                    "BGC"
+                ],
+                "description":"Baseline of EoC 500 GtCO2 with overshoot. No CDR interventions.",
+                "experiment":"No-CDR baseline for esm-500os-actall with disabled CDR",
+                "experiment_id":"esm-500os-nocdr",
+                "parent_activity_id":[
+                    "RESCUE"
+                ],
+                "parent_experiment_id":[
+                    "esm-hist"
+                ],
+                "required_model_components":[
+                    "AOGCM"
+                ],
+                "sub_experiment_id":[
+                    "none"
+                ]
+            },
+	    "esm-500-nocdr":{
+                "activity_id":[
+                    "RESCUE"
+                ],
+                "additional_allowed_model_components":[
+                    "AER",
+                    "CHEM",
+                    "BGC"
+                ],
+                "description":"Baseline of Pk 500 GtCO2 with overshoot. No CDR interventions.",
+                "experiment":"No-CDR baseline for esm-500-actall with disabled CDR",
+                "experiment_id":"esm-500os-nocdr",
+                "parent_activity_id":[
+                    "RESCUE"
+                ],
+                "parent_experiment_id":[
+                    "esm-hist"
+                ],
+                "required_model_components":[
+                    "AOGCM"
+                ],
+                "sub_experiment_id":[
+                    "none"
+                ]
+            },
 	    "1150os-nocdr-esmco2":{
                 "activity_id":[
                     "RESCUE"
@@ -2848,6 +2923,81 @@
                 "description":"Baseline of EoC 1150 GtCO2 with overshoot. No CDR interventions. CO2 prescribed from emission driven scenario with enabled CDR interventions (actall).",
                 "experiment":"Concentration-driven no-CDR baseline for esm-1150os-actall with disabled CDR. CO2 prescribed from the emission-driven scenario with enabled CDR (actall)",
                 "experiment_id":"1150os-nocdr-esmco2",
+                "parent_activity_id":[
+                    "RESCUE"
+                ],
+                "parent_experiment_id":[
+                    "esm-hist"
+                ],
+                "required_model_components":[
+                    "AOGCM"
+                ],
+                "sub_experiment_id":[
+                    "none"
+                ]
+            },
+	    "1150-nocdr-esmco2":{
+                "activity_id":[
+                    "RESCUE"
+                ],
+                "additional_allowed_model_components":[
+                    "AER",
+                    "CHEM",
+                    "BGC"
+                ],
+                "description":"Baseline of Pk 1150 GtCO2 with overshoot. No CDR interventions. CO2 prescribed from emission driven scenario with enabled CDR interventions (actall).",
+                "experiment":"Concentration-driven no-CDR baseline for esm-1150-actall with disabled CDR. CO2 prescribed from the emission-driven scenario with enabled CDR (actall)",
+                "experiment_id":"1150-nocdr-esmco2",
+                "parent_activity_id":[
+                    "RESCUE"
+                ],
+                "parent_experiment_id":[
+                    "esm-hist"
+                ],
+                "required_model_components":[
+                    "AOGCM"
+                ],
+                "sub_experiment_id":[
+                    "none"
+                ]
+            },
+	    "500os-nocdr-esmco2":{
+                "activity_id":[
+                    "RESCUE"
+                ],
+                "additional_allowed_model_components":[
+                    "AER",
+                    "CHEM",
+                    "BGC"
+                ],
+                "description":"Baseline of EoC 500 GtCO2 with overshoot. No CDR interventions. CO2 prescribed from emission driven scenario with enabled CDR interventions (actall).",
+                "experiment":"Concentration-driven no-CDR baseline for esm-500os-actall with disabled CDR. CO2 prescribed from the emission-driven scenario with enabled CDR (actall)",
+                "experiment_id":"500os-nocdr-esmco2",
+                "parent_activity_id":[
+                    "RESCUE"
+                ],
+                "parent_experiment_id":[
+                    "esm-hist"
+                ],
+                "required_model_components":[
+                    "AOGCM"
+                ],
+                "sub_experiment_id":[
+                    "none"
+                ]
+            },
+	    "500-nocdr-esmco2":{
+                "activity_id":[
+                    "RESCUE"
+                ],
+                "additional_allowed_model_components":[
+                    "AER",
+                    "CHEM",
+                    "BGC"
+                ],
+                "description":"Baseline of Pk 500 GtCO2 with overshoot. No CDR interventions. CO2 prescribed from emission driven scenario with enabled CDR interventions (actall).",
+                "experiment":"Concentration-driven no-CDR baseline for esm-500-actall with disabled CDR. CO2 prescribed from the emission-driven scenario with enabled CDR (actall)",
+                "experiment_id":"500-nocdr-esmco2",
                 "parent_activity_id":[
                     "RESCUE"
                 ],
